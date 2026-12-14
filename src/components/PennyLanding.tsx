@@ -147,3 +147,24 @@ export function PennyLanding() {
                   className="btn btn-dark"
                 >
                   <span>Unduh iOS (.ipa)</span>
+                  <span className="btn-meta">{PENNY_RELEASE.ios.size}</span>
+                </a>
+              </div>
+
+              <div className="hero-links">
+                <a href="#unduh">Panduan pasang &amp; SHA-256</a>
+                <span aria-hidden="true">·</span>
+                <span>Mulai dari Rp 0 bersih</span>
+              </div>
+            </div>
+
+            <div className="mockup-stage" aria-label="Pratinjau aplikasi Penny di iPhone">
+              <img
+                src="/assets/desain%20mockup/mockup-beranda.png"
+                alt="Layar Beranda Penny menampilkan sisa jatah harian dan tumpukan kartu dompet"
+                className="mockup-phone mockup-primary"
+                width={450}
+                height={1133}
+              />
+              <img
+                src="/assets/desain%20mockup/mockup-analitik.png"
