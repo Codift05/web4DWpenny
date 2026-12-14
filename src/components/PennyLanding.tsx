@@ -115,7 +115,21 @@ export function PennyLanding() {
             <div className="hero-copy">
               <div className="hero-meta-line">
                 <span className="live-stat num" aria-live="polite">
-                  <span className="live-dot" aria-hidden="true" />
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2.1"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 4v11" />
+                    <path d="m7.5 11.5 4.5 4.5 4.5-4.5" />
+                    <path d="M5 20h14" />
+                  </svg>
                   {stats === null ? 'Memuat...' : `${fmt(stats.total)} unduhan`}
                 </span>
               </div>
