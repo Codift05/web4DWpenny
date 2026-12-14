@@ -190,3 +190,24 @@ export function PennyLanding() {
 
             <div className="point-item">
               <h2>88+ logo merchant &amp; analitik</h2>
+              <p>
+                Numpad cepat bertitik ribuan, grafik 7 hari yang bisa diketuk, rasio QRIS dan
+                keinginan, serta rincian pengeluaran per bulan dan per hari.
+              </p>
+            </div>
+
+            <div className="point-item">
+              <h2>100% lokal di perangkat</h2>
+              <p>
+                Tanpa akun, tanpa server, tanpa pelacak. Data disimpan di SQLite perangkat dan bisa
+                di-export ke PDF, CSV, atau cadangan JSON kapan saja.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* Bagian Unduh & Panduan Pasang */}
+        <section className="download-section" id="unduh">
+          <div className="container">
+            <div className="section-bar">
+              <div>
