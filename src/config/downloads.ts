@@ -9,4 +9,10 @@ export const PENNY_RELEASE = {
     sha256: '06387ab0f144eec64531ef644579a420e7b5c795b607934352482a2fec9ec6e5',
     url: 'https://github.com/Codift05/penny-native/releases/download/v2.0.0/Penny-v2.0.0-Android.apk',
   },
+  ios: {
+    fileName: 'Penny-v2.0.0-iOS.ipa',
+    size: '13,6 MB',
+    installCmd: 'xtool install Penny-v2.0.0-iOS.ipa',
+    url: 'https://github.com/Codift05/penny-native/releases/download/v2.0.0/Penny-v2.0.0-iOS.ipa',
+  },
 } as const;
