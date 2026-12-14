@@ -126,3 +126,24 @@ export function PennyLanding() {
                 Tanpa ribet, tanpa login.
               </h1>
 
+              <p className="hero-sub">
+                Pencatat keuangan pribadi 100% lokal di perangkatmu. Atur siklus gajian, pantau
+                jatah harian otomatis, dan lihat ke mana uangmu pergi tanpa server dan tanpa iklan.
+              </p>
+
+              <div className="hero-actions">
+                <a
+                  href={PENNY_RELEASE.android.url}
+                  onClick={() => onDownloadClick('android')}
+                  className="btn btn-lime"
+                >
+                  <span>Unduh Android (.apk)</span>
+                  <span className="btn-meta">{PENNY_RELEASE.android.size}</span>
+                </a>
+
+                <a
+                  href={PENNY_RELEASE.ios.url}
+                  onClick={() => onDownloadClick('ios')}
+                  className="btn btn-dark"
+                >
+                  <span>Unduh iOS (.ipa)</span>
