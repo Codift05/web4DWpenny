@@ -168,3 +168,25 @@ export function PennyLanding() {
               />
               <img
                 src="/assets/desain%20mockup/mockup-analitik.png"
+                alt="Layar Analitik Penny menampilkan grafik 7 hari dan kategori pengeluaran"
+                className="mockup-phone mockup-secondary"
+                width={663}
+                height={972}
+              />
+            </div>
+          </div>
+        </section>
+
+        {/* 3 Poin Inti */}
+        <section className="points-section" aria-label="Ringkasan fitur">
+          <div className="container points-grid">
+            <div className="point-item">
+              <h2>Jatah harian otomatis</h2>
+              <p>
+                Target anggaran siklusmu dibagi sisa hari tersisa. Segar otomatis setiap berganti
+                hari pada pukul 00.00 maupun saat aplikasi dibuka kembali.
+              </p>
+            </div>
+
+            <div className="point-item">
+              <h2>88+ logo merchant &amp; analitik</h2>
