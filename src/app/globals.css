@@ -200,3 +200,44 @@ a {
   .btn-dark:hover {
     background: #242826;
   }
+  .btn-ghost-dark:hover {
+    background: rgba(255, 255, 255, 0.18);
+  }
+  .btn-copy:hover {
+    background: var(--surface-hover);
+  }
+}
+
+.btn-meta {
+  font-size: 0.8rem;
+  font-weight: 500;
+  opacity: 0.68;
+  font-variant-numeric: tabular-nums;
+}
+
+/* --------------------------------------------------------------------------
+   Hero — Pure white canvas + Transparent 3D Alpine-Green iPhone Mockups
+   -------------------------------------------------------------------------- */
+
+.hero {
+  padding: 64px 0 76px;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: 56px;
+}
+
+.hero-meta-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
