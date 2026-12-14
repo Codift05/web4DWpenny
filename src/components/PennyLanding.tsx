@@ -361,3 +361,24 @@ export function PennyLanding() {
                   className="btn btn-ghost-dark btn-sm"
                 >
                   Ko-fi
+                </a>
+                <a
+                  href={PENNY_RELEASE.links.repo}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-ghost-dark btn-sm"
+                >
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      {/* Footer 1 Baris */}
+      <footer className="footer">
+        <div className="container footer-inner">
+          <div className="footer-left">
+            <img
+              src="/assets/icon/penny_icon_rounded.png"
