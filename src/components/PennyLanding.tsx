@@ -82,8 +82,8 @@ export function PennyLanding() {
             <img
               src="/assets/icon/penny_icon_rounded.png"
               alt=""
-              width={32}
-              height={32}
+              width={30}
+              height={30}
               className="brand-icon"
             />
             <span className="brand-name">Penny</span>
@@ -91,15 +91,19 @@ export function PennyLanding() {
           </a>
 
           <nav className="nav-links" aria-label="Navigasi">
-            <a href="#unduh">Unduh</a>
+            <a href="#unduh">Panduan</a>
             <a href="#dukung">Dukung</a>
             <a href={PENNY_RELEASE.links.repo} target="_blank" rel="noopener noreferrer">
               GitHub
             </a>
           </nav>
 
-          <a href="#unduh" className="btn btn-dark btn-sm">
-            Unduh Gratis
+          <a href="#unduh" className="nav-mobile-link">
+            Panduan
+          </a>
+
+          <a href="#unduh" className="btn btn-dark btn-sm nav-desktop-cta">
+            Unduh
           </a>
         </div>
       </header>
@@ -108,16 +112,12 @@ export function PennyLanding() {
         {/* Hero */}
         <section className="hero">
           <div className="container hero-grid">
-            <div>
+            <div className="hero-copy">
               <div className="hero-meta-line">
                 <span className="live-stat num" aria-live="polite">
                   <span className="live-dot" aria-hidden="true" />
-                  {stats === null ? 'Memuat unduhan...' : `${fmt(stats.total)} unduhan`}
+                  {stats === null ? 'Memuat...' : `${fmt(stats.total)} unduhan`}
                 </span>
-                <span aria-hidden="true">·</span>
-                <span>100% Offline</span>
-                <span aria-hidden="true">·</span>
-                <span>MIT</span>
               </div>
 
               <h1>
@@ -126,10 +126,7 @@ export function PennyLanding() {
                 Tanpa ribet, tanpa login.
               </h1>
 
-              <p className="hero-sub">
-                Pencatat keuangan pribadi 100% lokal di perangkatmu. Atur siklus gajian, pantau
-                jatah harian otomatis, dan lihat ke mana uangmu pergi tanpa server dan tanpa iklan.
-              </p>
+              <p className="hero-sub">Keuangan pribadi 100% offline di HP kamu.</p>
 
               <div className="hero-actions">
                 <a
@@ -137,8 +134,8 @@ export function PennyLanding() {
                   onClick={() => onDownloadClick('android')}
                   className="btn btn-lime"
                 >
-                  <span>Unduh Android (.apk)</span>
-                  <span className="btn-meta">{PENNY_RELEASE.android.size}</span>
+                  <span>Android</span>
+                  <span className="btn-meta">.apk</span>
                 </a>
 
                 <a
@@ -146,29 +143,23 @@ export function PennyLanding() {
                   onClick={() => onDownloadClick('ios')}
                   className="btn btn-dark"
                 >
-                  <span>Unduh iOS (.ipa)</span>
-                  <span className="btn-meta">{PENNY_RELEASE.ios.size}</span>
+                  <span>iOS</span>
+                  <span className="btn-meta">.ipa</span>
                 </a>
-              </div>
-
-              <div className="hero-links">
-                <a href="#unduh">Panduan pasang &amp; SHA-256</a>
-                <span aria-hidden="true">·</span>
-                <span>Mulai dari Rp 0 bersih</span>
               </div>
             </div>
 
             <div className="mockup-stage" aria-label="Pratinjau aplikasi Penny di iPhone">
               <img
                 src="/assets/desain%20mockup/mockup-beranda.png"
-                alt="Layar Beranda Penny menampilkan sisa jatah harian dan tumpukan kartu dompet"
+                alt="Layar Beranda Penny"
                 className="mockup-phone mockup-primary"
                 width={450}
                 height={1133}
               />
               <img
                 src="/assets/desain%20mockup/mockup-analitik.png"
-                alt="Layar Analitik Penny menampilkan grafik 7 hari dan kategori pengeluaran"
+                alt="Layar Analitik Penny"
                 className="mockup-phone mockup-secondary"
                 width={663}
                 height={972}
@@ -182,26 +173,17 @@ export function PennyLanding() {
           <div className="container points-grid">
             <div className="point-item">
               <h2>Jatah harian otomatis</h2>
-              <p>
-                Target anggaran siklusmu dibagi sisa hari tersisa. Segar otomatis setiap berganti
-                hari pada pukul 00.00 maupun saat aplikasi dibuka kembali.
-              </p>
+              <p>Anggaran dibagi sisa hari, segar otomatis tiap pukul 00.00.</p>
             </div>
 
             <div className="point-item">
-              <h2>88+ logo merchant &amp; analitik</h2>
-              <p>
-                Numpad cepat bertitik ribuan, grafik 7 hari yang bisa diketuk, rasio QRIS dan
-                keinginan, serta rincian pengeluaran per bulan dan per hari.
-              </p>
+              <h2>88+ logo &amp; analitik</h2>
+              <p>Numpad cepat, grafik 7 hari interaktif, dan rekap bulanan.</p>
             </div>
 
             <div className="point-item">
-              <h2>100% lokal di perangkat</h2>
-              <p>
-                Tanpa akun, tanpa server, tanpa pelacak. Data disimpan di SQLite perangkat dan bisa
-                di-export ke PDF, CSV, atau cadangan JSON kapan saja.
-              </p>
+              <h2>100% lokal di SQLite</h2>
+              <p>Tanpa akun atau server. Export PDF, CSV, dan JSON kapan saja.</p>
             </div>
           </div>
         </section>
@@ -210,10 +192,8 @@ export function PennyLanding() {
         <section className="download-section" id="unduh">
           <div className="container">
             <div className="section-bar">
-              <div>
-                <h2>Unduh &amp; Pasang</h2>
-                <p>Pilih berkas sesuai perangkat. Instalasi baru selalu dimulai bersih dari Rp 0.</p>
-              </div>
+              <h2>Unduh &amp; Pasang</h2>
+              <p>Mulai bersih dari Rp 0.</p>
             </div>
 
             <div className="download-split">
@@ -236,7 +216,6 @@ export function PennyLanding() {
                   <span>v{PENNY_RELEASE.build}</span>
                   <span>{PENNY_RELEASE.android.size}</span>
                   <span>{PENNY_RELEASE.android.arch}</span>
-                  <span>{PENNY_RELEASE.packageId}</span>
                 </div>
 
                 <a
@@ -260,12 +239,12 @@ export function PennyLanding() {
                 </div>
 
                 <ol className="install-steps">
-                  <li>Unduh berkas APK ke HP Android kamu.</li>
+                  <li>Unduh dan buka berkas APK.</li>
                   <li>
-                    Buka berkasnya; jika diminta, aktifkan <em>Izinkan dari sumber ini</em>.
+                    Aktifkan <em>Izinkan dari sumber ini</em> bila diminta.
                   </li>
                   <li>
-                    Ketuk <strong>Instal</strong> dan langsung mulai dari saldo kosong.
+                    Ketuk <strong>Instal</strong>.
                   </li>
                 </ol>
               </article>
@@ -289,7 +268,6 @@ export function PennyLanding() {
                   <span>v{PENNY_RELEASE.build}</span>
                   <span>{PENNY_RELEASE.ios.size}</span>
                   <span>Sideload</span>
-                  <span>Tanpa jailbreak</span>
                 </div>
 
                 <a
@@ -313,13 +291,12 @@ export function PennyLanding() {
                 </div>
 
                 <ol className="install-steps">
-                  <li>Unduh berkas IPA ke komputer atau iPhone kamu.</li>
+                  <li>Unduh berkas IPA.</li>
                   <li>
                     Pasang lewat <code>xtool</code>, AltStore, atau SideStore.
                   </li>
                   <li>
-                    Buka <strong>Pengaturan → Umum → Manajemen Perangkat</strong> lalu ketuk{' '}
-                    <strong>Percayai</strong>.
+                    Percayai di <strong>Pengaturan → Umum → Manajemen Perangkat</strong>.
                   </li>
                 </ol>
               </article>
@@ -332,9 +309,9 @@ export function PennyLanding() {
           <div className="container">
             <div className="support-bar">
               <div className="support-copy">
-                <h2>Gratis, sumber terbuka, dan tanpa iklan.</h2>
+                <h2>Gratis &amp; open source</h2>
                 <p>
-                  Dikembangkan oleh{' '}
+                  Dibuat oleh{' '}
                   <a
                     href={PENNY_RELEASE.links.developer}
                     target="_blank"
@@ -342,7 +319,6 @@ export function PennyLanding() {
                   >
                     @Codift05
                   </a>
-                  . Dukung pengembangan berikutnya jika Penny membantumu.
                 </p>
               </div>
               <div className="support-actions">
@@ -383,20 +359,20 @@ export function PennyLanding() {
             <img
               src="/assets/icon/penny_icon_rounded.png"
               alt=""
-              width={22}
-              height={22}
+              width={20}
+              height={20}
               className="brand-icon"
             />
             <span>
-              <strong>Penny</strong> · 100% lokal di perangkat · Tanpa akun
+              <strong>Penny</strong> · MIT License
             </span>
           </div>
           <div className="footer-right">
             <a href={PENNY_RELEASE.links.releasePage} target="_blank" rel="noopener noreferrer">
-              Rilis v{PENNY_RELEASE.version}
+              v{PENNY_RELEASE.version}
             </a>
-            <a href={PENNY_RELEASE.links.license} target="_blank" rel="noopener noreferrer">
-              MIT License
+            <a href={PENNY_RELEASE.links.repo} target="_blank" rel="noopener noreferrer">
+              GitHub
             </a>
           </div>
         </div>

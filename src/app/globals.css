@@ -141,6 +141,13 @@ a {
   color: var(--ink);
 }
 
+.nav-mobile-link {
+  display: none;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
 /* --------------------------------------------------------------------------
    Buttons — crisp, borderless, ZERO bounce
    -------------------------------------------------------------------------- */
@@ -667,100 +674,117 @@ a {
   }
 
   .topbar-inner {
-    height: 58px;
+    height: 54px;
   }
 
-  .nav-links {
+  .brand-ver,
+  .nav-links,
+  .nav-desktop-cta {
     display: none;
   }
 
+  .nav-mobile-link {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 2px;
+  }
+
   .hero {
-    padding: 28px 0 44px;
+    padding: 24px 0 36px;
   }
 
   .hero-grid {
-    gap: 32px;
+    gap: 28px;
+  }
+
+  .hero-copy {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
   }
 
   .hero-meta-line {
     font-size: 0.8rem;
-    gap: 8px;
-    margin-bottom: 14px;
+    margin-bottom: 12px;
+    justify-content: center;
   }
 
   .hero h1 {
-    font-size: clamp(1.88rem, 8.2vw, 2.3rem);
+    font-size: clamp(1.85rem, 7.8vw, 2.25rem);
     line-height: 1.1;
-    margin-bottom: 14px;
+    margin-bottom: 10px;
   }
 
   .hero-sub {
     font-size: 0.94rem;
-    line-height: 1.6;
-    margin-bottom: 22px;
+    line-height: 1.5;
+    margin-bottom: 20px;
   }
 
   .hero-actions {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
-    margin-bottom: 16px;
+    margin-bottom: 0;
   }
 
   .hero-actions .btn {
     width: 100%;
-    min-height: 48px;
-  }
-
-  .hero-links {
-    font-size: 0.82rem;
-    gap: 8px 10px;
+    min-height: 46px;
+    padding: 13px 14px;
+    font-size: 0.9rem;
   }
 
   .mockup-stage {
-    min-height: 290px;
-    padding-top: 6px;
+    min-height: 270px;
+    padding-top: 4px;
+    justify-content: center;
   }
 
   .mockup-primary {
-    width: 48%;
-    max-width: 185px;
+    width: 46%;
+    max-width: 175px;
     transform: translateX(0);
   }
 
   .mockup-secondary {
-    width: 56%;
-    max-width: 215px;
-    margin-left: -52px;
-    transform: translateY(14px);
+    width: 54%;
+    max-width: 205px;
+    margin-left: -48px;
+    transform: translateY(12px);
   }
 
   .points-section {
-    padding: 36px 0;
+    padding: 32px 0;
   }
 
   .download-section {
-    padding: 48px 0;
+    padding: 40px 0;
   }
 
   .section-bar {
-    margin-bottom: 22px;
+    margin-bottom: 20px;
+    display: block;
   }
 
   .dl-panel {
     padding: 20px;
-    gap: 16px;
+    gap: 14px;
   }
 
   .dl-panel .btn {
-    min-height: 48px;
+    min-height: 46px;
   }
 
   .support-section {
-    padding-bottom: 44px;
+    padding-bottom: 36px;
   }
 
   .support-bar {
-    padding: 22px 20px;
-    gap: 16px;
+    padding: 20px;
+    gap: 14px;
   }
 
   .support-actions {
@@ -773,8 +797,8 @@ a {
   }
 
   .footer-inner {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
   }
 }
