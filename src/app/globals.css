@@ -363,3 +363,43 @@ a {
 }
 
 .point-item p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+  line-height: 1.62;
+}
+
+/* --------------------------------------------------------------------------
+   Download & Install Split — Borderless tonal panels
+   -------------------------------------------------------------------------- */
+
+.download-section {
+  padding: 76px 0;
+}
+
+.section-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.section-bar h2 {
+  margin: 0 0 6px;
+  font-size: clamp(1.6rem, 2.8vw, 2.15rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.section-bar p {
+  margin: 0;
+  color: var(--ink-secondary);
+  font-size: 0.94rem;
+}
+
+.live-summary {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.8rem;
