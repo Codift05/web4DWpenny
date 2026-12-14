@@ -17,7 +17,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://penny-native.vercel.app'),
+  metadataBase: new URL('https://penny.web.id'),
   title: 'Penny · Catat jajan 5 detik',
   description:
     'Pencatat keuangan pribadi 100% lokal di perangkatmu. Atur siklus gajian, pantau jatah harian, dan lihat ke mana uangmu pergi. Unduh gratis Android APK & iOS IPA.',
