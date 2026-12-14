@@ -14,8 +14,12 @@ export function PennyLanding() {
   const [stats, setStats] = useState<DownloadStats | null>(null);
   const [copiedKey, setCopiedKey] = useState<'sha' | 'xtool' | null>(null);
   const [detectedOs, setDetectedOs] = useState<'android' | 'ios' | null>(null);
+  const [sourceUrl, setSourceUrl] = useState(
+    'https://raw.githubusercontent.com/Codift05/web4DWpenny/main/public/altstore.json',
+  );
 
   useEffect(() => {
+    setSourceUrl(`${window.location.origin}/altstore.json`);
     const ua = navigator.userAgent || '';
     if (/Android/i.test(ua)) setDetectedOs('android');
     else if (/iPhone|iPad|iPod/i.test(ua)) setDetectedOs('ios');
@@ -292,6 +296,21 @@ export function PennyLanding() {
                   Unduh IPA iOS
                 </a>
 
+                <div className="ios-quick-row">
+                  <a
+                    href={`altstore://source?url=${encodeURIComponent(sourceUrl)}`}
+                    className="btn btn-soft btn-sm"
+                  >
+                    + AltStore
+                  </a>
+                  <a
+                    href={`sidestore://source?url=${encodeURIComponent(sourceUrl)}`}
+                    className="btn btn-soft btn-sm"
+                  >
+                    + SideStore
+                  </a>
+                </div>
+
                 <div className="code-line">
                   <span className="code-tag">CLI</span>
                   <code>{PENNY_RELEASE.ios.installCmd}</code>
@@ -305,12 +324,17 @@ export function PennyLanding() {
                 </div>
 
                 <ol className="install-steps">
-                  <li>Unduh berkas IPA.</li>
                   <li>
-                    Pasang lewat <code>xtool</code>, AltStore, atau SideStore.
+                    Paling cepat: ketuk <strong>+ AltStore</strong> atau <strong>+ SideStore</strong>{' '}
+                    langsung dari iPhone.
                   </li>
                   <li>
-                    Percayai di <strong>Pengaturan → Umum → Manajemen Perangkat</strong>.
+                    Tanpa AltStore: unduh <code>.ipa</code> lalu pasang via <strong>Sideloadly</strong>{' '}
+                    atau <code>xtool</code> di laptop.
+                  </li>
+                  <li>
+                    Buka <strong>Pengaturan → Umum → Manajemen Perangkat</strong> lalu ketuk{' '}
+                    <strong>Percayai</strong>.
                   </li>
                 </ol>
               </article>

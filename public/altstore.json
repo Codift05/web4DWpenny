@@ -1,0 +1,41 @@
+{
+  "name": "Penny",
+  "subtitle": "Pencatat keuangan pribadi 100% offline",
+  "description": "Sumber rilis resmi Penny untuk AltStore dan SideStore.",
+  "iconURL": "https://raw.githubusercontent.com/Codift05/web4DWpenny/main/public/assets/icon/penny_icon_rounded.png",
+  "website": "https://github.com/Codift05/penny-native",
+  "tintColor": "#243731",
+  "apps": [
+    {
+      "name": "Penny",
+      "bundleIdentifier": "com.penny.app",
+      "developerName": "Codift05",
+      "subtitle": "Catat jajan 5 detik. Tanpa ribet, tanpa login.",
+      "localizedDescription": "Pencatat keuangan pribadi 100% lokal di perangkatmu (SQLite). Atur siklus gajian, pantau jatah harian otomatis yang segar tiap pukul 00.00, 88+ logo merchant lokal, analitik bulanan & harian, serta export PDF/CSV/JSON tanpa akun dan tanpa server.",
+      "iconURL": "https://raw.githubusercontent.com/Codift05/web4DWpenny/main/public/assets/icon/penny_icon_rounded.png",
+      "tintColor": "#243731",
+      "category": "utilities",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Codift05/web4DWpenny/main/public/assets/screenshots/beranda.png",
+        "https://raw.githubusercontent.com/Codift05/web4DWpenny/main/public/assets/screenshots/analitik.png",
+        "https://raw.githubusercontent.com/Codift05/web4DWpenny/main/public/assets/screenshots/preset.png"
+      ],
+      "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "3",
+          "date": "2026-12-13",
+          "localizedDescription": "Rilis bersih v2.0.0: onboarding 1 layar, jatah harian auto-refresh 00.00, 88+ logo merchant, analitik bulanan & grafik 7 hari interaktif.",
+          "downloadURL": "https://github.com/Codift05/penny-native/releases/download/v2.0.0/Penny-v2.0.0-iOS.ipa",
+          "size": 13623016,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
