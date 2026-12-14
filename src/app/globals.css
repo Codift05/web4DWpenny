@@ -606,3 +606,44 @@ a {
 
 .footer-left {
   display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.footer-left strong {
+  color: var(--ink);
+}
+
+.footer-right {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.footer-right a:hover {
+  color: var(--ink);
+}
+
+/* --------------------------------------------------------------------------
+   Responsive
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 960px) {
+  .hero-grid,
+  .download-split {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 44px 0 56px;
+  }
+
+  .hero-grid {
+    gap: 40px;
+  }
+
+  .mockup-stage {
+    min-height: 360px;
+  }
+
+  .points-grid {
