@@ -40,3 +40,25 @@ export function PennyLanding() {
     };
   }, []);
 
+  function onDownloadClick(platform: 'android' | 'ios') {
+    setStats((prev) => {
+      if (!prev) return prev;
+      return {
+        ...prev,
+        total: prev.total + 1,
+        android: platform === 'android' ? prev.android + 1 : prev.android,
+        ios: platform === 'ios' ? prev.ios + 1 : prev.ios,
+      };
+    });
+  }
+
+  async function copyText(key: 'sha' | 'xtool', text: string) {
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
