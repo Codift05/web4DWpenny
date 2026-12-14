@@ -62,3 +62,24 @@ export function PennyLanding() {
       ta.style.opacity = '0';
       document.body.appendChild(ta);
       ta.select();
+      document.execCommand('copy');
+      ta.remove();
+    }
+    setCopiedKey(key);
+    window.setTimeout(() => {
+      setCopiedKey((curr) => (curr === key ? null : curr));
+    }, 1600);
+  }
+
+  const fmt = (n: number) => n.toLocaleString('id-ID');
+
+  return (
+    <>
+      {/* Topbar Minimalis */}
+      <header className="topbar" id="top">
+        <div className="container topbar-inner">
+          <a className="brand" href="#top" aria-label="Penny">
+            <img
+              src="/assets/icon/penny_icon_rounded.png"
+              alt=""
+              width={32}
