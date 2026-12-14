@@ -1,0 +1,14 @@
+# Next.js & dependencies
+/node_modules
+/.next/
+/out/
+
+# Local binary installers (host via GitHub Releases, jangan push ke repo web)
+/downloads/*.apk
+/downloads/*.ipa
+
+# Env & OS
+.env*.local
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
