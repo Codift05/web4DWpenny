@@ -525,3 +525,44 @@ a {
   margin: 0;
   padding: 16px 0 0 18px;
   border-top: 1px solid rgba(17, 19, 18, 0.08);
+  display: grid;
+  gap: 8px;
+  font-size: 0.87rem;
+  color: var(--ink-secondary);
+}
+
+.install-steps code {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.82em;
+  background: var(--bg);
+  padding: 1px 6px;
+  border-radius: 5px;
+  color: var(--ink);
+}
+
+/* --------------------------------------------------------------------------
+   Compact Dark Support Strip
+   -------------------------------------------------------------------------- */
+
+.support-section {
+  padding-bottom: 64px;
+}
+
+.support-bar {
+  background: var(--ink);
+  color: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: 28px 32px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.support-copy h2 {
+  margin: 0 0 4px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
