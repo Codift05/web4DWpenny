@@ -339,3 +339,25 @@ export function PennyLanding() {
                     href={PENNY_RELEASE.links.developer}
                     target="_blank"
                     rel="noopener noreferrer"
+                  >
+                    @Codift05
+                  </a>
+                  . Dukung pengembangan berikutnya jika Penny membantumu.
+                </p>
+              </div>
+              <div className="support-actions">
+                <a
+                  href={PENNY_RELEASE.links.saweria}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-lime btn-sm"
+                >
+                  Saweria
+                </a>
+                <a
+                  href={PENNY_RELEASE.links.kofi}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-ghost-dark btn-sm"
+                >
+                  Ko-fi
