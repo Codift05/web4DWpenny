@@ -687,3 +687,44 @@ a {
 
   .hero-sub {
     font-size: 0.94rem;
+    line-height: 1.6;
+    margin-bottom: 22px;
+  }
+
+  .hero-actions {
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .hero-links {
+    font-size: 0.82rem;
+    gap: 8px 10px;
+  }
+
+  .mockup-stage {
+    min-height: 290px;
+    padding-top: 6px;
+  }
+
+  .mockup-primary {
+    width: 48%;
+    max-width: 185px;
+    transform: translateX(0);
+  }
+
+  .mockup-secondary {
+    width: 56%;
+    max-width: 215px;
+    margin-left: -52px;
+    transform: translateY(14px);
+  }
+
+  .points-section {
+    padding: 36px 0;
+  }
+
