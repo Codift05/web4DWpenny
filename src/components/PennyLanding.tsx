@@ -83,3 +83,24 @@ export function PennyLanding() {
               src="/assets/icon/penny_icon_rounded.png"
               alt=""
               width={32}
+              height={32}
+              className="brand-icon"
+            />
+            <span className="brand-name">Penny</span>
+            <span className="brand-ver">v{PENNY_RELEASE.version}</span>
+          </a>
+
+          <nav className="nav-links" aria-label="Navigasi">
+            <a href="#unduh">Unduh</a>
+            <a href="#dukung">Dukung</a>
+            <a href={PENNY_RELEASE.links.repo} target="_blank" rel="noopener noreferrer">
+              GitHub
+            </a>
+          </nav>
+
+          <a href="#unduh" className="btn btn-lime btn-sm">
+            Unduh Gratis
+          </a>
+        </div>
+      </header>
+
