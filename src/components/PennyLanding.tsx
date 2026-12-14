@@ -104,3 +104,25 @@ export function PennyLanding() {
         </div>
       </header>
 
+      <main>
+        {/* Hero */}
+        <section className="hero">
+          <div className="container hero-grid">
+            <div>
+              <div className="hero-meta-line">
+                <span className="live-stat num" aria-live="polite">
+                  <span className="live-dot" aria-hidden="true" />
+                  {stats === null ? 'Memuat unduhan...' : `${fmt(stats.total)} unduhan`}
+                </span>
+                <span aria-hidden="true">·</span>
+                <span>100% Offline</span>
+                <span aria-hidden="true">·</span>
+                <span>MIT</span>
+              </div>
+
+              <h1>
+                Catat jajan 5 detik.
+                <br />
+                Tanpa ribet, tanpa login.
+              </h1>
+
