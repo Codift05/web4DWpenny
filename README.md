@@ -27,3 +27,13 @@ npm run start
 1. Hubungkan repositori `Codift05/web4DWpenny` di dashboard Vercel.
 2. Vercel otomatis mendeteksi Next.js App Router — langsung klik **Deploy**.
 3. *(Opsional)* Tambahkan environment variable `GITHUB_TOKEN` di Vercel bila ingin menaikkan batas rate-limit GitHub API.
+
+## Konfigurasi Rilis & Tautan
+
+Seluruh versi, ukuran berkas, checksum SHA-256, dan URL unduhan dikelola di satu tempat: [`src/config/downloads.ts`](src/config/downloads.ts).
+
+- **Repositori Aplikasi:** https://github.com/Codift05/penny-native
+- **Halaman Rilis:** https://github.com/Codift05/penny-native/releases/tag/v2.0.0
+- **Saweria:** https://saweria.co/mippp
+- **Ko-fi:** https://ko-fi.com/mipmipp
+- **Lisensi:** [MIT](LICENSE)
