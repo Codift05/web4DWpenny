@@ -254,3 +254,24 @@ export function PennyLanding() {
                     type="button"
                     className={`btn-copy ${copiedKey === 'sha' ? 'is-copied' : ''}`}
                     onClick={() => copyText('sha', PENNY_RELEASE.android.sha256)}
+                  >
+                    {copiedKey === 'sha' ? 'Tersalin' : 'Salin'}
+                  </button>
+                </div>
+
+                <ol className="install-steps">
+                  <li>Unduh berkas APK ke HP Android kamu.</li>
+                  <li>
+                    Buka berkasnya; jika diminta, aktifkan <em>Izinkan dari sumber ini</em>.
+                  </li>
+                  <li>
+                    Ketuk <strong>Instal</strong> dan langsung mulai dari saldo kosong.
+                  </li>
+                </ol>
+              </article>
+
+              {/* iOS */}
+              <article className="dl-panel">
+                <div className="dl-top">
+                  <div>
+                    <div className="dl-platform">
