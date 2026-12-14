@@ -1,0 +1,40 @@
+/* ==========================================================================
+   Penny — Minimalist Editorial Download Page
+   Clean pure white canvas, tonal surfaces without borders, zero bounce
+   ========================================================================== */
+
+:root {
+  --bg: #ffffff;
+  --surface: #f5f6f5;
+  --surface-hover: #eceee9;
+  --line: #ebebea;
+
+  --ink: #111312;
+  --ink-secondary: #4c524f;
+  --muted: #767c79;
+
+  --lime: #d3f85a;
+  --lime-hover: #c6ee45;
+  --green: #17a55b;
+  --green-ink: #0e7a42;
+
+  --radius-lg: 22px;
+  --radius-md: 12px;
+  --radius-pill: 999px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans), system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
