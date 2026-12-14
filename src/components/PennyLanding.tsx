@@ -297,3 +297,24 @@ export function PennyLanding() {
                   onClick={() => onDownloadClick('ios')}
                   className="btn btn-dark btn-block"
                 >
+                  Unduh IPA iOS
+                </a>
+
+                <div className="code-line">
+                  <span className="code-tag">xtool</span>
+                  <code>{PENNY_RELEASE.ios.installCmd}</code>
+                  <button
+                    type="button"
+                    className={`btn-copy ${copiedKey === 'xtool' ? 'is-copied' : ''}`}
+                    onClick={() => copyText('xtool', PENNY_RELEASE.ios.installCmd)}
+                  >
+                    {copiedKey === 'xtool' ? 'Tersalin' : 'Salin'}
+                  </button>
+                </div>
+
+                <ol className="install-steps">
+                  <li>Unduh berkas IPA ke komputer atau iPhone kamu.</li>
+                  <li>
+                    Pasang lewat <code>xtool</code>, AltStore, atau SideStore.
+                  </li>
+                  <li>
