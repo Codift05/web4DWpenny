@@ -322,3 +322,44 @@ a {
 
 .mockup-primary {
   position: relative;
+  z-index: 2;
+  width: min(246px, 52%);
+  transform: translateX(-18px);
+}
+
+.mockup-secondary {
+  position: relative;
+  z-index: 1;
+  width: min(290px, 60%);
+  margin-left: -82px;
+  transform: translateY(18px);
+}
+
+/* --------------------------------------------------------------------------
+   3-Column Editorial Strip
+   -------------------------------------------------------------------------- */
+
+.points-section {
+  border-bottom: 1px solid var(--line);
+  padding: 52px 0;
+}
+
+.points-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 44px;
+}
+
+.point-item {
+  padding: 0;
+}
+
+.point-item h2 {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.point-item p {
