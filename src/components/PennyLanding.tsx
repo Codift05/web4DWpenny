@@ -275,3 +275,25 @@ export function PennyLanding() {
                 <div className="dl-top">
                   <div>
                     <div className="dl-platform">
+                      <span className="dl-os">iOS (iPhone)</span>
+                      {stats !== null && (
+                        <span className="dl-count num">{fmt(stats.ios)} unduhan</span>
+                      )}
+                    </div>
+                    <h3>{PENNY_RELEASE.ios.fileName}</h3>
+                  </div>
+                  {detectedOs === 'ios' && <span className="dl-detected">Perangkatmu</span>}
+                </div>
+
+                <div className="dl-specs">
+                  <span>v{PENNY_RELEASE.build}</span>
+                  <span>{PENNY_RELEASE.ios.size}</span>
+                  <span>Sideload</span>
+                  <span>Tanpa jailbreak</span>
+                </div>
+
+                <a
+                  href={PENNY_RELEASE.ios.url}
+                  onClick={() => onDownloadClick('ios')}
+                  className="btn btn-dark btn-block"
+                >
