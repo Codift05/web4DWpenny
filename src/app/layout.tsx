@@ -18,7 +18,7 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://penny-native.vercel.app'),
-  title: 'Penny — Catat jajan 5 detik. Tanpa ribet, tanpa login.',
+  title: 'Penny · Catat jajan 5 detik',
   description:
     'Pencatat keuangan pribadi 100% lokal di perangkatmu. Atur siklus gajian, pantau jatah harian, dan lihat ke mana uangmu pergi. Unduh gratis Android APK & iOS IPA.',
   icons: {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     apple: '/assets/icon/penny_icon_rounded.png',
   },
   openGraph: {
-    title: 'Penny — Pencatat Keuangan Pribadi 100% Offline',
+    title: 'Penny · Pencatat Keuangan Pribadi 100% Offline',
     description:
       'Catat jajan 5 detik. Tanpa ribet, tanpa login. Semua data berjalan lokal di SQLite perangkatmu.',
     images: ['/assets/screenshots/beranda.png'],
