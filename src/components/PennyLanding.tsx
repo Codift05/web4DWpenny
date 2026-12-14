@@ -19,3 +19,24 @@ export function PennyLanding() {
     const ua = navigator.userAgent || '';
     if (/Android/i.test(ua)) setDetectedOs('android');
     else if (/iPhone|iPad|iPod/i.test(ua)) setDetectedOs('ios');
+
+    let active = true;
+    const fetchStats = async () => {
+      try {
+        const res = await fetch('/api/downloads', { cache: 'no-store' });
+        if (!res.ok) return;
+        const data = (await res.json()) as DownloadStats;
+        if (active) setStats(data);
+      } catch {
+        // Diamkan bila offline; angka akan coba muat lagi pada interval berikut.
+      }
+    };
+
+    fetchStats();
+    const timer = window.setInterval(fetchStats, 30_000);
+    return () => {
+      active = false;
+      window.clearInterval(timer);
+    };
+  }, []);
+
