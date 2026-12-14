@@ -403,3 +403,44 @@ a {
 .live-summary {
   font-family: var(--font-mono), monospace;
   font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.download-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.dl-panel {
+  background: var(--surface);
+  border: 0;
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.dl-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.dl-platform {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.dl-os {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.dl-count {
+  font-size: 0.8rem;
