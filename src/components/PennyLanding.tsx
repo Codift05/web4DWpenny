@@ -382,3 +382,25 @@ export function PennyLanding() {
           <div className="footer-left">
             <img
               src="/assets/icon/penny_icon_rounded.png"
+              alt=""
+              width={22}
+              height={22}
+              className="brand-icon"
+            />
+            <span>
+              <strong>Penny</strong> · 100% lokal di perangkat · Tanpa akun
+            </span>
+          </div>
+          <div className="footer-right">
+            <a href={PENNY_RELEASE.links.releasePage} target="_blank" rel="noopener noreferrer">
+              Rilis v{PENNY_RELEASE.version}
+            </a>
+            <a href={PENNY_RELEASE.links.license} target="_blank" rel="noopener noreferrer">
+              MIT License
+            </a>
+          </div>
+        </div>
+      </footer>
+    </>
+  );
+}
