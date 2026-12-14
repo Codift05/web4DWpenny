@@ -282,3 +282,43 @@ a {
   margin-bottom: 20px;
 }
 
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.hero-links a {
+  color: var(--ink-secondary);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: #d4d8d2;
+  transition: color 140ms ease, text-decoration-color 140ms ease;
+}
+
+.hero-links a:hover {
+  color: var(--ink);
+  text-decoration-color: var(--ink);
+}
+
+/* Transparent 3D iPhone Stage */
+.mockup-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 490px;
+}
+
+.mockup-phone {
+  filter: drop-shadow(0 26px 38px rgba(17, 19, 18, 0.16));
+  user-select: none;
+  pointer-events: none;
+}
+
+.mockup-primary {
+  position: relative;
