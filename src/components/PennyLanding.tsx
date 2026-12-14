@@ -211,3 +211,25 @@ export function PennyLanding() {
           <div className="container">
             <div className="section-bar">
               <div>
+                <h2>Unduh &amp; Pasang</h2>
+                <p>Pilih berkas sesuai perangkat. Instalasi baru selalu dimulai bersih dari Rp 0.</p>
+              </div>
+            </div>
+
+            <div className="download-split">
+              {/* Android */}
+              <article className="dl-panel">
+                <div className="dl-top">
+                  <div>
+                    <div className="dl-platform">
+                      <span className="dl-os">Android</span>
+                      {stats !== null && (
+                        <span className="dl-count num">{fmt(stats.android)} unduhan</span>
+                      )}
+                    </div>
+                    <h3>{PENNY_RELEASE.android.fileName}</h3>
+                  </div>
+                  {detectedOs === 'android' && <span className="dl-detected">Perangkatmu</span>}
+                </div>
+
+                <div className="dl-specs">
