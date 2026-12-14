@@ -98,7 +98,7 @@ export function PennyLanding() {
             </a>
           </nav>
 
-          <a href="#unduh" className="btn btn-lime btn-sm">
+          <a href="#unduh" className="btn btn-dark btn-sm">
             Unduh Gratis
           </a>
         </div>
@@ -301,7 +301,7 @@ export function PennyLanding() {
                 </a>
 
                 <div className="code-line">
-                  <span className="code-tag">xtool</span>
+                  <span className="code-tag">CLI</span>
                   <code>{PENNY_RELEASE.ios.installCmd}</code>
                   <button
                     type="button"
@@ -318,8 +318,8 @@ export function PennyLanding() {
                     Pasang lewat <code>xtool</code>, AltStore, atau SideStore.
                   </li>
                   <li>
-                    Buka <strong>Pengaturan → Umum → VPN &amp; Manajemen Perangkat</strong> lalu
-                    ketuk <strong>Percayai</strong>.
+                    Buka <strong>Pengaturan → Umum → Manajemen Perangkat</strong> lalu ketuk{' '}
+                    <strong>Percayai</strong>.
                   </li>
                 </ol>
               </article>
