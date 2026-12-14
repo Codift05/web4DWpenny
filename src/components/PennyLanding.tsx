@@ -233,3 +233,24 @@ export function PennyLanding() {
                 </div>
 
                 <div className="dl-specs">
+                  <span>v{PENNY_RELEASE.build}</span>
+                  <span>{PENNY_RELEASE.android.size}</span>
+                  <span>{PENNY_RELEASE.android.arch}</span>
+                  <span>{PENNY_RELEASE.packageId}</span>
+                </div>
+
+                <a
+                  href={PENNY_RELEASE.android.url}
+                  onClick={() => onDownloadClick('android')}
+                  className="btn btn-lime btn-block"
+                >
+                  Unduh APK Android
+                </a>
+
+                <div className="code-line">
+                  <span className="code-tag">SHA-256</span>
+                  <code>{PENNY_RELEASE.android.sha256}</code>
+                  <button
+                    type="button"
+                    className={`btn-copy ${copiedKey === 'sha' ? 'is-copied' : ''}`}
+                    onClick={() => copyText('sha', PENNY_RELEASE.android.sha256)}
