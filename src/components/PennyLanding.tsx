@@ -347,9 +347,9 @@ export function PennyLanding() {
           <div className="container">
             <div className="support-bar">
               <div className="support-copy">
-                <h2>Gratis &amp; open source</h2>
+                <h2>Bantu Penny masuk Play Store &amp; App Store</h2>
                 <p>
-                  Dibuat oleh{' '}
+                  Dibuat gratis &amp; tanpa iklan oleh{' '}
                   <a
                     href={PENNY_RELEASE.links.developer}
                     target="_blank"
@@ -357,6 +357,8 @@ export function PennyLanding() {
                   >
                     @Codift05
                   </a>
+                  . Dukunganmu membantu biaya publikasi Play Store &amp; App Store agar nanti bisa
+                  langsung install 1 klik.
                 </p>
               </div>
               <div className="support-actions">
