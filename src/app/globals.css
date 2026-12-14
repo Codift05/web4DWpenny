@@ -728,3 +728,44 @@ a {
     padding: 36px 0;
   }
 
+  .download-section {
+    padding: 48px 0;
+  }
+
+  .section-bar {
+    margin-bottom: 22px;
+  }
+
+  .dl-panel {
+    padding: 20px;
+    gap: 16px;
+  }
+
+  .dl-panel .btn {
+    min-height: 48px;
+  }
+
+  .support-section {
+    padding-bottom: 44px;
+  }
+
+  .support-bar {
+    padding: 22px 20px;
+    gap: 16px;
+  }
+
+  .support-actions {
+    width: 100%;
+  }
+
+  .support-actions .btn {
+    flex: 1 1 auto;
+    min-height: 42px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
