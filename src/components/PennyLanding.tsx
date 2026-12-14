@@ -318,3 +318,24 @@ export function PennyLanding() {
                     Pasang lewat <code>xtool</code>, AltStore, atau SideStore.
                   </li>
                   <li>
+                    Buka <strong>Pengaturan → Umum → VPN &amp; Manajemen Perangkat</strong> lalu
+                    ketuk <strong>Percayai</strong>.
+                  </li>
+                </ol>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        {/* Strip Dukung Developer */}
+        <section className="support-section" id="dukung">
+          <div className="container">
+            <div className="support-bar">
+              <div className="support-copy">
+                <h2>Gratis, sumber terbuka, dan tanpa iklan.</h2>
+                <p>
+                  Dikembangkan oleh{' '}
+                  <a
+                    href={PENNY_RELEASE.links.developer}
+                    target="_blank"
+                    rel="noopener noreferrer"
