@@ -647,3 +647,43 @@ a {
   }
 
   .points-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 640px) {
+  .container {
+    width: min(1120px, calc(100% - 32px));
+  }
+
+  .topbar-inner {
+    height: 58px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .hero {
+    padding: 28px 0 44px;
+  }
+
+  .hero-grid {
+    gap: 32px;
+  }
+
+  .hero-meta-line {
+    font-size: 0.8rem;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.88rem, 8.2vw, 2.3rem);
+    line-height: 1.1;
+    margin-bottom: 14px;
+  }
+
+  .hero-sub {
+    font-size: 0.94rem;
