@@ -231,6 +231,10 @@ a {
   gap: 56px;
 }
 
+.hero-grid > * {
+  min-width: 0;
+}
+
 .hero-meta-line {
   display: flex;
   flex-wrap: wrap;
@@ -375,6 +379,7 @@ a {
 
 .download-section {
   padding: 76px 0;
+  scroll-margin-top: 72px;
 }
 
 .section-bar {
@@ -420,6 +425,8 @@ a {
   display: flex;
   flex-direction: column;
   gap: 18px;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .dl-top {
@@ -481,6 +488,9 @@ a {
   border-radius: var(--radius-md);
   border: 0;
   background: var(--bg);
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
 }
 
 .code-tag {
@@ -546,6 +556,7 @@ a {
 
 .support-section {
   padding-bottom: 64px;
+  scroll-margin-top: 72px;
 }
 
 .support-bar {
@@ -631,7 +642,7 @@ a {
 @media (max-width: 960px) {
   .hero-grid,
   .download-split {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .hero {
@@ -647,7 +658,7 @@ a {
   }
 
   .points-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 28px;
   }
 }
